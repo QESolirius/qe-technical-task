@@ -25,3 +25,4 @@ Please create a new private Github repository in your own account, with your wor
 ## NB:
 
 We are aware that the technical skill of QA professionals varies greatly. The test will be trivial for some and hard for others. As such not being able to complete the entire task doesn't mean your application won't be considered. However this is your chance to shine, please do aim to do your best work, and good luck!
+
